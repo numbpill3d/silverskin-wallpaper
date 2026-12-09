@@ -1,0 +1,14 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "splicer scorn (voidrane)"
+            }
+        ],
+        "Id": "Silverskin",
+        "License": "CC-BY-SA-4.0",
+        "Name": "Silverskin",
+        "Website": "https://github.com/numbpill3d/silverskin-wallpaper",
+        "Version": "1.0"
+    }
+}
